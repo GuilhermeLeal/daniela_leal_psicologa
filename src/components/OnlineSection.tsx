@@ -1,42 +1,26 @@
-import onlineTherapy from "@/assets/online-therapy.jpg";
+import WhatsAppLink from "@/components/WhatsAppLink";
 
-const OnlineSection = () => {
-  return (
-    <section className="py-20 lg:py-32 bg-cream">
-      <div className="section-container">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Left Column - Content */}
-          <div className="space-y-8">
-            <h2 className="font-heading text-3xl md:text-4xl text-mocha leading-tight">
-              Atendimento Presencial
-              <br />
-              e Online. Entre em contato
-              <br />
-              para agendar um horário.
-            </h2>
-
-            <a
-              href="#contato"
-              className="inline-block border-2 border-mocha text-mocha px-8 py-3 text-sm tracking-wider hover:bg-mocha hover:text-cream transition-all duration-300"
-            >
-              FALE CONOSCO
-            </a>
-          </div>
-
-          {/* Right Column - Image */}
-          <div className="relative max-w-lg mx-auto lg:mx-0 lg:ml-auto">
-            <div className="image-rounded aspect-[4/3] shadow-2xl overflow-hidden">
-              <img
-                src={onlineTherapy}
-                alt="Atendimento online"
-                className="w-full h-full object-cover"
-              />
-            </div>
-          </div>
-        </div>
+const OnlineSection = () => (
+  <section id="atendimento" className="border-y border-border bg-background py-16 lg:py-24">
+    <div className="section-container grid gap-8 lg:grid-cols-[1fr_1.5fr] lg:gap-14">
+      <div>
+        <h2 className="section-title font-semibold text-mocha">Atendimento psicológico on-line</h2>
+        <p className="mt-3 text-lg leading-relaxed text-mocha-light">Sessões individuais para adultos, por videochamada.</p>
       </div>
-    </section>
-  );
-};
+      <div>
+        <ol className="list-decimal space-y-4 pl-6 text-lg leading-relaxed text-mocha-light marker:font-semibold marker:text-mocha">
+          <li className="pl-2">Entre em contato pelo WhatsApp para saber sobre disponibilidade e horários.</li>
+          <li className="pl-2">Combinamos a primeira sessão e as orientações para acessar a videochamada.</li>
+          <li className="pl-2">Na primeira sessão, conversamos sobre sua história, suas necessidades e os próximos passos.</li>
+        </ol>
+        <p className="mt-5 leading-relaxed text-mocha-light">
+          Se você é brasileiro e mora no exterior, informe apenas o país no primeiro contato para
+          conversarmos sobre a possibilidade de atendimento.
+        </p>
+        <WhatsAppLink className="mt-6 bg-mocha text-cream hover:bg-mocha-light" />
+      </div>
+    </div>
+  </section>
+);
 
 export default OnlineSection;

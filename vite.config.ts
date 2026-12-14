@@ -12,6 +12,14 @@ export default defineConfig(({ mode }) => ({
       overlay: false,
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        home: path.resolve(__dirname, "index.html"),
+        bipolarDisorder: path.resolve(__dirname, "transtorno-bipolar/index.html"),
+      },
+    },
+  },
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {
     alias: {

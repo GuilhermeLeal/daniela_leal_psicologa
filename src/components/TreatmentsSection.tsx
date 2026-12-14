@@ -1,65 +1,45 @@
-import { Frown, Brain, Users, Moon, Gamepad2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { bipolarPagePath } from "@/lib/practice";
 
-const TreatmentsSection = () => {
-  const treatments = [
-    {
-      icon: Frown,
-      title: "Transtornos de Humor / Ansiedade e depressão",
-    },
-    {
-      icon: Brain,
-      title: "Traumas e compulsões",
-    },
-    {
-      icon: Users,
-      title: "Fobia Social",
-    },
-    {
-      icon: Moon,
-      title: "Transtornos do sono",
-    },
-    {
-      icon: Gamepad2,
-      title: "Transtornos do jogo",
-    },
-    {
-      icon: Brain,
-      title: "TDAH",
-    },
-  ];
+const TreatmentsSection = () => (
+  <section id="tratamentos" aria-labelledby="areas-de-atuacao" className="bg-cream-dark py-16 lg:py-24">
+    <div className="section-container">
+      <h2 id="areas-de-atuacao" className="section-title mb-8 font-semibold text-mocha">Áreas de atuação</h2>
 
-  return (
-    <section id="tratamentos" className="py-20 lg:py-32 bg-cream-dark">
-      <div className="section-container">
-        <div className="text-center mb-16">
-          <h2 className="section-title text-mocha">PRINCIPAIS</h2>
-          <p className="section-title-accent italic">TRATAMENTOS</p>
-        </div>
+      <article id="transtorno-bipolar" className="rounded-[2rem] bg-mocha p-6 text-cream sm:p-10">
+        <h3 className="font-heading text-4xl font-semibold sm:text-5xl">Transtorno bipolar</h3>
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream/90 sm:text-lg">
+          Mudanças no humor, no sono e na energia podem afetar a rotina e os relacionamentos.
+          A psicoterapia oferece espaço para entender esses sinais, acompanhar padrões e planejar o
+          que fazer quando surgem mudanças, em articulação com o acompanhamento psiquiátrico quando indicado.
+        </p>
+        <a
+          href={bipolarPagePath}
+          className="mt-5 inline-flex items-center gap-2 py-2 font-semibold underline underline-offset-4 hover:text-white"
+        >
+          Entenda o papel da psicoterapia no transtorno bipolar <ArrowRight aria-hidden="true" className="size-4 shrink-0" />
+        </a>
+      </article>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
-          {treatments.map((treatment, index) => (
-            <div key={index} className="card-treatment">
-              <div className="card-treatment-icon">
-                <treatment.icon className="w-7 h-7" />
-              </div>
-              <p className="text-sm text-foreground text-center leading-relaxed">
-                {treatment.title}
-              </p>
-            </div>
-          ))}
-        </div>
-
-        <div className="text-center">
-          <a
-            href="#contato"
-            className="inline-block border-2 border-mocha text-mocha px-8 py-3 text-sm tracking-wider hover:bg-mocha hover:text-cream transition-all duration-300"
-          >
-            OUTROS TRATAMENTOS
-          </a>
-        </div>
+      <div className="mt-5 grid gap-5 md:grid-cols-2">
+        <article id="depressao" className="rounded-2xl border border-border bg-cream p-6 sm:p-8">
+          <h3 className="font-heading text-3xl font-semibold text-mocha">Depressão</h3>
+          <p className="mt-3 leading-relaxed text-mocha-light">
+            Tristeza persistente, perda de interesse e alterações no sono podem afetar o dia a dia.
+            A psicoterapia pode ajudar a compreender essas dificuldades e a retomar, gradualmente,
+            atividades que têm significado para você.
+          </p>
+        </article>
+        <article id="ansiedade" className="rounded-2xl border border-border bg-cream p-6 sm:p-8">
+          <h3 className="font-heading text-3xl font-semibold text-mocha">Ansiedade</h3>
+          <p className="mt-3 leading-relaxed text-mocha-light">
+            Quando a preocupação ou o medo passam a interferir na rotina, podemos trabalhar nas
+            sessões para identificar os gatilhos e desenvolver formas de lidar com as situações difíceis.
+          </p>
+        </article>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default TreatmentsSection;
