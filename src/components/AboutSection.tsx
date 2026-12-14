@@ -1,36 +1,29 @@
-import profileAbout from "@/assets/profile-about.jpg";
-import { Smile, Heart } from "lucide-react";
-const AboutSection = () => {
-  return <section id="sobre" className="py-20 lg:py-32 bg-cream">
-      <div className="section-container">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Left Column - Title & Image */}
-          <div className="space-y-8">
-            <div>
-              <h2 className="section-title text-mocha">SOBRE</h2>
-              <p className="section-title-accent italic">MIM</p>
-            </div>
+import { practice } from "@/lib/practice";
 
-            <div className="relative max-w-md mx-auto lg:mx-0">
-              <div className="image-rounded aspect-[4/5] shadow-2xl">
-                <img src={profileAbout} alt="Daniela Leal - Psicóloga" className="w-full h-full object-cover" />
-              </div>
-              {/* Decorative circle accent */}
-              <div className="absolute -bottom-4 -right-4 w-24 h-24 rounded-full bg-sage-light opacity-60" />
-            </div>
-          </div>
-
-          {/* Right Column - Text */}
-          <div className="flex items-center">
-            <p className="text-lg leading-relaxed text-foreground">
-              Sou psicóloga, especializada em{" "}
-              <strong>Terapia Cognitivo-Comportamental (TCC)</strong> com
-              práticas baseadas em evidências atuando em diversos transtornos
-              mentais.
-            </p>
-          </div>
+const AboutSection = () => (
+  <section id="sobre" className="border-t border-border bg-background py-16 lg:py-24">
+    <div className="section-container grid gap-7 lg:grid-cols-[1fr_2fr] lg:gap-14">
+      <div>
+        <h2 className="section-title font-semibold text-mocha">Sobre Daniela</h2>
+        <p className="mt-3 font-semibold text-mocha-light">{practice.registration}</p>
+      </div>
+      <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-mocha-light">
+        <p>
+          Sou Daniela Leal, psicóloga clínica. Minha atuação é voltada à psicoterapia de adultos,
+          com atenção especial às pessoas que convivem com transtorno bipolar e outros transtornos do humor.
+        </p>
+        <p>
+          Nas sessões, conversamos sobre o que você está vivendo, como isso afeta sua rotina e quais
+          estratégias fazem sentido para o seu momento. Os objetivos são definidos em conjunto, com
+          espaço para revê-los ao longo do acompanhamento.
+        </p>
+        <div id="formacao" className="rounded-2xl border border-border bg-cream p-5">
+          <h3 className="font-heading text-2xl font-semibold text-mocha">Formação acadêmica</h3>
+          <p className="mt-1 text-base">{practice.education}.</p>
         </div>
       </div>
-    </section>;
-};
+    </div>
+  </section>
+);
+
 export default AboutSection;
