@@ -1,4 +1,4 @@
-import profileAbout from "@/assets/profile-about.jpg";
+import profilePortrait from "@/assets/daniela-retrato-principal.webp";
 import WhatsAppLink from "@/components/WhatsAppLink";
 import { practice } from "@/lib/practice";
 
@@ -24,12 +24,12 @@ const HeroSection = () => (
 
       <figure className="mx-auto w-full max-w-md lg:mr-0">
         <img
-          src={profileAbout}
+          src={profilePortrait}
           alt="Daniela Leal, psicóloga clínica"
-          width={560}
-          height={560}
+          width={1024}
+          height={1536}
           fetchPriority="high"
-          className="aspect-square w-full rounded-[2rem] object-cover shadow-xl"
+          className="aspect-[4/5] w-full rounded-[2rem] object-cover object-[center_36%] shadow-xl"
         />
       </figure>
     </div>

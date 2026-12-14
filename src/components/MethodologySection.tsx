@@ -1,4 +1,4 @@
-import methodologyImg from "@/assets/methodology.jpg";
+import methodologyPortrait from "@/assets/daniela-retrato-tcc.webp";
 
 const MethodologySection = () => (
   <section id="metodologia" className="bg-cream py-16 lg:py-24">
@@ -16,10 +16,12 @@ const MethodologySection = () => (
         </p>
       </div>
       <img
-        src={methodologyImg}
+        src={methodologyPortrait}
         alt=""
+        width={853}
+        height={1280}
         loading="lazy"
-        className="aspect-[4/3] w-full max-w-md rounded-[2rem] object-cover lg:justify-self-end"
+        className="aspect-[4/3] w-full max-w-md rounded-[2rem] object-cover object-[center_24%] lg:justify-self-end"
       />
     </div>
   </section>
