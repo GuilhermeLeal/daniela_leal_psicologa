@@ -21,7 +21,7 @@ const MethodologySection = () => (
         width={853}
         height={1280}
         loading="lazy"
-        className="aspect-[4/3] w-full max-w-md rounded-[2rem] object-cover object-[center_24%] lg:justify-self-end"
+        className="h-auto w-full max-w-md justify-self-center rounded-[2rem] lg:justify-self-end"
       />
     </div>
   </section>
