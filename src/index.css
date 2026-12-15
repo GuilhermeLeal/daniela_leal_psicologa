@@ -6,65 +6,41 @@
 
 @layer base {
   :root {
-    /* Main brand colors - warm mocha/brown palette */
-    --background: 40 20% 97%;
-    --foreground: 25 30% 20%;
+    --brand-petroleum: 188.93617 50.53763% 18.23529%; /* #173F46 */
+    --brand-deep-blue: 207.27273 30.84112% 20.98039%; /* #253746 */
+    --brand-sage: 113.33333 10.84337% 67.45098%; /* #A5B5A3 */
+    --brand-sand: 37.50000 34.78261% 90.98039%; /* #F0EAE0 */
+    --brand-off-white: 45.00000 28.57143% 97.25490%; /* #FAF9F6 */
+    --brand-warm-gray: 24.44444 15.25424% 34.70588%; /* #66564B */
 
-    --card: 40 25% 95%;
-    --card-foreground: 25 30% 20%;
-
-    --popover: 40 25% 95%;
-    --popover-foreground: 25 30% 20%;
-
-    /* Deep mocha brown - primary brand color */
-    --primary: 25 30% 22%;
-    --primary-foreground: 40 30% 96%;
-
-    /* Warm cream */
-    --secondary: 35 30% 92%;
-    --secondary-foreground: 25 30% 22%;
-
-    /* Light cream for muted elements */
-    --muted: 35 25% 90%;
-    --muted-foreground: 25 20% 45%;
-
-    /* Soft sage green accent */
-    --accent: 150 25% 45%;
-    --accent-foreground: 40 30% 96%;
-
+    --background: var(--brand-off-white);
+    --foreground: var(--brand-warm-gray);
+    --card: var(--brand-off-white);
+    --card-foreground: var(--brand-warm-gray);
+    --popover: var(--card);
+    --popover-foreground: var(--card-foreground);
+    --primary: var(--brand-petroleum);
+    --primary-foreground: var(--brand-off-white);
+    --secondary: var(--brand-sand);
+    --secondary-foreground: var(--brand-deep-blue);
+    --muted: var(--secondary);
+    --muted-foreground: var(--foreground);
+    --accent: var(--brand-sage);
+    --accent-foreground: var(--brand-deep-blue);
     --destructive: 0 84% 60%;
-    --destructive-foreground: 40 30% 96%;
-
-    --border: 35 25% 85%;
-    --input: 35 25% 85%;
-    --ring: 25 30% 22%;
-
+    --destructive-foreground: var(--brand-off-white);
+    --border: 36 16% 82%;
+    --input: var(--border);
+    --ring: var(--primary);
     --radius: 0.5rem;
-
-    /* Custom colors for psychology theme */
-    --ocean: 195 60% 55%;
-    --ocean-light: 195 50% 85%;
-    --ocean-dark: 195 65% 35%;
-    
-    --cream: 40 30% 96%;
-    --cream-dark: 35 25% 90%;
-    
-    --mocha: 25 30% 22%;
-    --mocha-light: 25 25% 35%;
-    --mocha-lighter: 25 20% 50%;
-    
-    --sage: 150 25% 45%;
-    --sage-light: 150 25% 85%;
-
-    /* Sidebar tokens */
-    --sidebar-background: 40 25% 95%;
-    --sidebar-foreground: 25 30% 20%;
-    --sidebar-primary: 25 30% 22%;
-    --sidebar-primary-foreground: 40 30% 96%;
-    --sidebar-accent: 35 30% 92%;
-    --sidebar-accent-foreground: 25 30% 22%;
-    --sidebar-border: 35 25% 85%;
-    --sidebar-ring: 25 30% 22%;
+    --sidebar-background: var(--card);
+    --sidebar-foreground: var(--card-foreground);
+    --sidebar-primary: var(--primary);
+    --sidebar-primary-foreground: var(--primary-foreground);
+    --sidebar-accent: var(--secondary);
+    --sidebar-accent-foreground: var(--secondary-foreground);
+    --sidebar-border: var(--border);
+    --sidebar-ring: var(--ring);
   }
 
   .dark {
@@ -95,20 +71,6 @@
     --border: 25 20% 20%;
     --input: 25 20% 20%;
     --ring: 40 30% 80%;
-
-    --ocean: 195 55% 50%;
-    --ocean-light: 195 40% 25%;
-    --ocean-dark: 195 50% 65%;
-    
-    --cream: 25 20% 15%;
-    --cream-dark: 25 20% 12%;
-    
-    --mocha: 40 25% 85%;
-    --mocha-light: 35 20% 70%;
-    --mocha-lighter: 35 15% 55%;
-    
-    --sage: 150 25% 50%;
-    --sage-light: 150 20% 25%;
 
     --sidebar-background: 25 25% 12%;
     --sidebar-foreground: 40 25% 95%;
@@ -156,10 +118,6 @@
     @apply font-heading text-4xl md:text-5xl lg:text-6xl tracking-wide;
   }
 
-  .section-title-accent {
-    @apply font-heading italic text-4xl md:text-5xl lg:text-6xl tracking-wide text-mocha;
-  }
-
   .section-container {
     @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
   }
@@ -171,58 +129,10 @@
   .image-circle {
     @apply rounded-full overflow-hidden aspect-square object-cover;
   }
-
-  .card-treatment {
-    @apply flex flex-col items-center gap-3 p-6 text-center;
-  }
-
-  .card-treatment-icon {
-    @apply w-16 h-16 rounded-full border-2 border-mocha flex items-center justify-center text-mocha;
-  }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
-  }
-
-  .text-mocha {
-    color: hsl(var(--mocha));
-  }
-
-  .text-mocha-light {
-    color: hsl(var(--mocha-light));
-  }
-
-  .text-cream {
-    color: hsl(var(--cream));
-  }
-
-  .bg-mocha {
-    background-color: hsl(var(--mocha));
-  }
-
-  .bg-cream {
-    background-color: hsl(var(--cream));
-  }
-
-  .bg-cream-dark {
-    background-color: hsl(var(--cream-dark));
-  }
-
-  .bg-ocean {
-    background-color: hsl(var(--ocean));
-  }
-
-  .bg-sage-light {
-    background-color: hsl(var(--sage-light));
-  }
-
-  .border-mocha {
-    border-color: hsl(var(--mocha));
-  }
-
-  .border-cream {
-    border-color: hsl(var(--cream));
   }
 }

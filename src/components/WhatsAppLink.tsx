@@ -11,9 +11,9 @@ const WhatsAppLink = ({ className = "", children = "Agendar pelo WhatsApp" }: Wh
     href={whatsappUrl}
     target="_blank"
     rel="noopener noreferrer"
-    className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors ${className}`}
+    className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90 ${className}`}
   >
-    <MessageCircle aria-hidden="true" className="size-5 shrink-0" />
+    <MessageCircle aria-hidden="true" className="size-5 shrink-0 text-sage dark:text-primary-foreground" />
     {children}
   </a>
 );

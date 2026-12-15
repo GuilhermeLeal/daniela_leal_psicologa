@@ -15,20 +15,20 @@ const Header = ({ onHome = true }: { onHome?: boolean }) => {
   const menuIcon = isMenuOpen ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />;
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-cream/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-sage/30 bg-deep-blue">
       <div className="section-container flex min-h-20 flex-wrap items-center justify-between gap-x-4">
         <a
           href={onHome ? "#inicio" : "/"}
           className="flex flex-col py-3"
           onClick={() => setIsMenuOpen(false)}
         >
-          <span className="font-heading text-2xl font-semibold text-mocha">{practice.name}</span>
-          <span className="text-xs font-semibold text-mocha-light">Psicóloga · {practice.registration}</span>
+          <span className="font-heading text-2xl font-semibold text-off-white">{practice.name}</span>
+          <span className="text-xs font-semibold text-sage">Psicóloga · {practice.registration}</span>
         </a>
 
         <button
           type="button"
-          className="rounded-lg p-3 text-mocha lg:hidden"
+          className="rounded-lg p-3 text-off-white lg:hidden"
           onClick={() => setIsMenuOpen(!isMenuOpen)}
           aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
           aria-controls="navegacao"
@@ -47,7 +47,7 @@ const Header = ({ onHome = true }: { onHome?: boolean }) => {
               key={id}
               href={`${onHome ? "" : "/"}#${id}`}
               onClick={() => setIsMenuOpen(false)}
-              className="py-3 text-sm font-semibold text-mocha-light hover:text-mocha hover:underline"
+              className="py-3 text-sm font-semibold text-off-white hover:text-sage hover:underline"
             >
               {label}
             </a>
