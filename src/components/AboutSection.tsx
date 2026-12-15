@@ -10,7 +10,7 @@ const AboutSection = () => (
       <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-muted-foreground">
         <p>
           Sou Daniela Leal, psicóloga clínica. Minha atuação é voltada à psicoterapia de adultos,
-          com atenção especial às pessoas que convivem com transtorno bipolar e outros transtornos do humor.
+          com atenção especial às pessoas que convivem com Transtorno Bipolar e outros transtornos do humor.
         </p>
         <p>
           Nas sessões, conversamos sobre o que você está vivendo, como isso afeta sua rotina e quais
