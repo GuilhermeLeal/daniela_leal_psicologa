@@ -61,25 +61,9 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-        // Custom psychology theme colors
-        ocean: {
-          DEFAULT: "hsl(var(--ocean))",
-          light: "hsl(var(--ocean-light))",
-          dark: "hsl(var(--ocean-dark))",
-        },
-        cream: {
-          DEFAULT: "hsl(var(--cream))",
-          dark: "hsl(var(--cream-dark))",
-        },
-        mocha: {
-          DEFAULT: "hsl(var(--mocha))",
-          light: "hsl(var(--mocha-light))",
-          lighter: "hsl(var(--mocha-lighter))",
-        },
-        sage: {
-          DEFAULT: "hsl(var(--sage))",
-          light: "hsl(var(--sage-light))",
-        },
+        "deep-blue": "hsl(var(--brand-deep-blue))",
+        "off-white": "hsl(var(--brand-off-white))",
+        sage: "hsl(var(--brand-sage))",
       },
       borderRadius: {
         lg: "var(--radius)",

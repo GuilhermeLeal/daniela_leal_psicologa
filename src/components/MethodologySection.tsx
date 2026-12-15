@@ -1,10 +1,10 @@
 import methodologyPortrait from "@/assets/daniela-retrato-tcc.webp";
 
 const MethodologySection = () => (
-  <section id="metodologia" className="bg-cream py-16 lg:py-24">
+  <section id="metodologia" className="bg-background py-16 lg:py-24">
     <div className="section-container grid items-center gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-16">
-      <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-mocha-light">
-        <h2 className="section-title font-semibold text-mocha">Como funciona a TCC</h2>
+      <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-muted-foreground">
+        <h2 className="section-title font-semibold text-primary">Como funciona a TCC</h2>
         <p>
           A Terapia Cognitivo-Comportamental (TCC) explora como pensamentos, emoções e
           comportamentos se relacionam no dia a dia.

@@ -18,14 +18,14 @@ const questions = [
 ];
 
 const FAQSection = () => (
-  <section id="perguntas-frequentes" className="bg-cream py-16 lg:py-24">
+  <section id="perguntas-frequentes" className="bg-background py-16 lg:py-24">
     <div className="section-container grid gap-8 lg:grid-cols-[1fr_1.5fr] lg:gap-14">
-      <h2 className="section-title font-semibold text-mocha">Perguntas frequentes</h2>
+      <h2 className="section-title font-semibold text-primary">Perguntas frequentes</h2>
       <div className="border-b border-border">
         {questions.map(({ question, answer }) => (
           <details key={question} className="border-t border-border py-4">
-            <summary className="cursor-pointer py-2 font-semibold text-mocha">{question}</summary>
-            <p className="pb-2 pl-4 leading-relaxed text-mocha-light">{answer}</p>
+            <summary className="cursor-pointer py-2 font-semibold text-primary">{question}</summary>
+            <p className="pb-2 pl-4 leading-relaxed text-muted-foreground">{answer}</p>
           </details>
         ))}
       </div>
