@@ -7,7 +7,7 @@ const TreatmentsSection = () => (
       <h2 id="areas-de-atuacao" className="section-title mb-8 font-semibold text-mocha">Áreas de atuação</h2>
 
       <article id="transtorno-bipolar" className="rounded-[2rem] bg-mocha p-6 text-cream sm:p-10">
-        <h3 className="font-heading text-4xl font-semibold sm:text-5xl">Transtorno bipolar</h3>
+        <h3 className="font-heading text-4xl font-semibold sm:text-5xl">Transtorno Bipolar</h3>
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream/90 sm:text-lg">
           Mudanças no humor, no sono e na energia podem afetar a rotina e os relacionamentos.
           A psicoterapia oferece espaço para entender esses sinais, acompanhar padrões e planejar o
@@ -30,11 +30,12 @@ const TreatmentsSection = () => (
             atividades que têm significado para você.
           </p>
         </article>
-        <article id="ansiedade" className="rounded-2xl border border-border bg-cream p-6 sm:p-8">
-          <h3 className="font-heading text-3xl font-semibold text-mocha">Ansiedade</h3>
+        <article id="tdah" className="rounded-2xl border border-border bg-cream p-6 sm:p-8">
+          <h3 className="font-heading text-3xl font-semibold text-mocha">TDAH</h3>
           <p className="mt-3 leading-relaxed text-mocha-light">
-            Quando a preocupação ou o medo passam a interferir na rotina, podemos trabalhar nas
-            sessões para identificar os gatilhos e desenvolver formas de lidar com as situações difíceis.
+            Dificuldades para manter o foco, organizar tarefas ou administrar o tempo podem impactar
+            diferentes áreas da vida. Na psicoterapia, podemos compreender esses desafios e desenvolver
+            estratégias para melhorar a organização, a regulação emocional e lidar com as demandas do dia a dia.
           </p>
         </article>
       </div>

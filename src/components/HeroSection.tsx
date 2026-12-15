@@ -8,10 +8,10 @@ const HeroSection = () => (
       <div>
         <p className="mb-5 text-sm font-semibold text-mocha-light">Psicóloga clínica · {practice.registration}</p>
         <h1 className="text-balance font-heading text-[clamp(2.65rem,6vw,4.8rem)] font-semibold leading-[0.98] text-mocha">
-          Psicoterapia <span className="whitespace-nowrap">on-line</span> para adultos com foco em transtorno bipolar
+          Psicoterapia <span className="whitespace-nowrap">on-line</span> para adultos com foco em Transtorno Bipolar
         </h1>
         <p className="mt-6 max-w-xl text-lg leading-relaxed text-mocha-light">
-          Acompanhamento psicológico para transtornos do humor, depressão e ansiedade, com Terapia
+          Acompanhamento psicológico para transtornos do humor, depressão e TDAH, com Terapia
           Cognitivo-Comportamental (TCC) e um plano de cuidado construído em conjunto.
         </p>
         <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">

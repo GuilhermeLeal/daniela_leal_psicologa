@@ -4,7 +4,7 @@ const AboutSection = () => (
   <section id="sobre" className="border-t border-border bg-background py-16 lg:py-24">
     <div className="section-container grid gap-7 lg:grid-cols-[1fr_2fr] lg:gap-14">
       <div>
-        <h2 className="section-title font-semibold text-mocha">Sobre Daniela</h2>
+        <h2 className="section-title font-semibold text-mocha">Sobre mim</h2>
         <p className="mt-3 font-semibold text-mocha-light">{practice.registration}</p>
       </div>
       <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-mocha-light">

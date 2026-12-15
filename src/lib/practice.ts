@@ -1,7 +1,7 @@
 export const practice = {
   name: "Daniela C C Leal",
   registration: "CRP 02/33020",
-  education: "Formação e especialização em Terapia Cognitivo-Comportamental e Psicopatologia",
+  education: "Formada em Psicologia, com pós-graduação em Terapia Cognitivo-Comportamental e Psicopatologia",
   phone: "(81) 99937-2466",
   email: "daniela.leal@yahoo.com.br",
   instagram: "https://www.instagram.com/daniela.leal.psi/",
