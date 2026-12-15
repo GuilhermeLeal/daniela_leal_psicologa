@@ -4,7 +4,7 @@ import { practice } from "@/lib/practice";
 
 const navigation = [
   { id: "sobre", label: "Sobre" },
-  { id: "transtorno-bipolar", label: "Transtorno bipolar" },
+  { id: "transtorno-bipolar", label: "Transtorno Bipolar" },
   { id: "metodologia", label: "Abordagem TCC" },
   { id: "atendimento", label: "Atendimento on-line" },
   { id: "contato", label: "Contato" },

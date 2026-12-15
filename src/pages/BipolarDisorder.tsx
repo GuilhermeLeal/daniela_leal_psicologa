@@ -14,7 +14,7 @@ const BipolarDisorder = () => (
               Voltar às áreas de atuação
             </a>
             <h1 className="mt-5 max-w-3xl text-balance font-heading text-5xl font-semibold leading-none text-primary md:text-7xl">
-              Psicoterapia para transtorno bipolar
+              Psicoterapia para Transtorno Bipolar
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">
               Entenda como o acompanhamento psicológico para adultos pode ajudar a reconhecer
@@ -26,9 +26,9 @@ const BipolarDisorder = () => (
         <div className="section-container py-12 sm:py-16">
           <div className="max-w-3xl space-y-10 text-lg leading-relaxed text-muted-foreground">
             <section>
-              <h2 className="mb-3 font-heading text-4xl font-semibold text-primary">Entendendo o transtorno bipolar</h2>
+              <h2 className="mb-3 font-heading text-4xl font-semibold text-primary">Entendendo o Transtorno Bipolar</h2>
               <p>
-                O transtorno bipolar envolve episódios de alteração do humor e da energia. Conforme
+                O Transtorno Bipolar envolve episódios de alteração do humor e da energia. Conforme
                 o tipo, podem ocorrer episódios de mania ou hipomania e episódios depressivos. Essas
                 alterações podem afetar o sono, o comportamento e a capacidade de realizar atividades
                 do dia a dia.
@@ -52,8 +52,8 @@ const BipolarDisorder = () => (
             <section>
               <h2 className="mb-3 font-heading text-3xl font-semibold text-primary">Referências</h2>
               <ul className="space-y-3">
-                <li><a className="underline underline-offset-4" href="https://www.nimh.nih.gov/health/publications/bipolar-disorder">Transtorno bipolar — National Institute of Mental Health (em inglês)</a></li>
-                <li><a className="underline underline-offset-4" href="https://www.nice.org.uk/guidance/cg185">Avaliação e manejo do transtorno bipolar — NICE (em inglês)</a></li>
+                <li><a className="underline underline-offset-4" href="https://www.nimh.nih.gov/health/publications/bipolar-disorder">Transtorno Bipolar — National Institute of Mental Health (em inglês)</a></li>
+                <li><a className="underline underline-offset-4" href="https://www.nice.org.uk/guidance/cg185">Avaliação e manejo do Transtorno Bipolar — NICE (em inglês)</a></li>
               </ul>
             </section>
           </div>

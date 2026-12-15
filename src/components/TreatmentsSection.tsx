@@ -17,7 +17,7 @@ const TreatmentsSection = () => (
           href={bipolarPagePath}
           className="mt-5 inline-flex items-center gap-2 py-2 font-semibold underline underline-offset-4 hover:text-sage"
         >
-          Entenda o papel da psicoterapia no transtorno bipolar <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-sage" />
+          Entenda o papel da psicoterapia no Transtorno Bipolar <ArrowRight aria-hidden="true" className="size-4 shrink-0 text-sage" />
         </a>
       </article>
 

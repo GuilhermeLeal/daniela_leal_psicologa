@@ -4,8 +4,8 @@ const questions = [
     answer: "Na primeira conversa, avaliamos se o formato atende à sua necessidade e se é possível conversar com privacidade e uma conexão adequada.",
   },
   {
-    question: "Você atende pessoas com transtorno bipolar?",
-    answer: "Sim. O atendimento inclui acompanhamento psicológico de adultos com transtorno bipolar, com objetivos definidos de acordo com as necessidades de cada pessoa.",
+    question: "Você atende pessoas com Transtorno Bipolar?",
+    answer: "Sim. O atendimento inclui acompanhamento psicológico de adultos com Transtorno Bipolar, com objetivos definidos de acordo com as necessidades de cada pessoa.",
   },
   {
     question: "A psicoterapia substitui o acompanhamento psiquiátrico?",
