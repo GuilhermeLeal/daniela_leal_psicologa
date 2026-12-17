@@ -1,6 +1,6 @@
 const questions = [
   {
-    question: "Como saber se o atendimento on-line é adequado para mim?",
+    question: "Como saber se o atendimento online é adequado para mim?",
     answer: "Na primeira conversa, avaliamos se o formato atende à sua necessidade e se é possível conversar com privacidade e uma conexão adequada.",
   },
   {

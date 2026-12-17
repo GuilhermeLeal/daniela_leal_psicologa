@@ -7,6 +7,6 @@ export const practice = {
   instagram: "https://www.instagram.com/daniela.leal.psi/",
 };
 
-const message = "Olá, Daniela. Gostaria de informações sobre o atendimento psicológico on-line.";
+const message = "Olá, Daniela. Gostaria de informações sobre o atendimento psicológico online.";
 export const whatsappUrl = `https://wa.me/5581999372466?text=${encodeURIComponent(message)}`;
 export const bipolarPagePath = "/transtorno-bipolar/";

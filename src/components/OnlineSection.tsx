@@ -4,7 +4,7 @@ const OnlineSection = () => (
   <section id="atendimento" className="border-y border-border bg-secondary py-16 lg:py-24">
     <div className="section-container grid gap-8 lg:grid-cols-[1fr_1.5fr] lg:gap-14">
       <div>
-        <h2 className="section-title font-semibold text-primary">Atendimento psicológico on-line</h2>
+        <h2 className="section-title font-semibold text-primary">Atendimento psicológico online</h2>
         <p className="mt-3 text-lg leading-relaxed text-muted-foreground">Sessões individuais para adultos, por videochamada.</p>
       </div>
       <div>

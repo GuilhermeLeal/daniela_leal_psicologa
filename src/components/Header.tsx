@@ -6,7 +6,7 @@ const navigation = [
   { id: "sobre", label: "Sobre" },
   { id: "transtorno-bipolar", label: "Transtorno Bipolar" },
   { id: "metodologia", label: "Abordagem TCC" },
-  { id: "atendimento", label: "Atendimento on-line" },
+  { id: "atendimento", label: "Atendimento online" },
   { id: "contato", label: "Contato" },
 ];
 
